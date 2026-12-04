@@ -1,0 +1,45 @@
+# Data Ethics in Analytics
+
+## Introduction
+
+Data ethics refers to the responsible use of data while protecting people's privacy, rights and fairness. It is important in data analytics because organizations collect and analyze large amounts of personal information.
+
+## 1. Privacy
+
+Privacy means protecting personal information such as names, phone numbers, email addresses and financial details. Organizations must store data securely and use it only for appropriate purposes.
+
+**Example:** Online shopping websites should protect customers' personal and payment information from unauthorized access.
+
+## 2. Consent
+
+Consent means getting permission from people before collecting or using their personal information. Users should clearly understand what data is collected and how it will be used.
+
+**Example:** A mobile application should ask permission before accessing a user's location, contacts or camera.
+
+## 3. Bias in Analytics
+
+Bias occurs when data or analytical models produce unfair results for certain groups of people. It can happen when training data is incomplete or contains existing discrimination.
+
+**Example:** An AI recruitment system may unfairly prefer male candidates if it is trained mainly on historical hiring data that favors men.
+
+## 4. Real-World Examples
+
+**Example 1: Cambridge Analytica (Privacy and Consent)**
+
+Cambridge Analytica collected Facebook users' personal information through an application and used it for voter profiling and targeted advertising. The case highlighted the importance of protecting personal data and obtaining honest, informed consent.
+
+**Example 2: Amazon AI Recruitment Tool (Bias)**
+
+In 2018, Reuters reported that Amazon abandoned an experimental AI recruitment tool because it showed bias against women. The system learned patterns from historical resumes and did not evaluate candidates in a gender-neutral way.
+
+## 5. Best Practices for Data Ethics
+
+- Collect only necessary personal information.
+- Obtain clear permission from users.
+- Keep personal data secure.
+- Check analytical models for bias.
+- Use data transparently and responsibly.
+
+## Conclusion
+
+Data ethics plays an important role in building trust and fairness in analytics. Every organization should respect privacy, obtain proper consent and reduce bias to ensure responsible data usage.
